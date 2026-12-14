@@ -1,0 +1,7 @@
+..........                                                               [100%]
+10 passed in 2.42s
+benchmark v1
+benchmark v2
+replay
+benchmark update
+done

@@ -1,0 +1,6 @@
+{
+  "ready_successful_n": 1297,
+  "mae": 4.052305430632689,
+  "cutoff": "2026-05-01 00:00:00+00:00",
+  "scope": "actual non-shadow responses including fallback; technical failures counted separately"
+}

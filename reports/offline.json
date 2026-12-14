@@ -1,0 +1,115 @@
+{
+  "baseline": {
+    "all": {
+      "n": 4592,
+      "positive_underestimates": 2269,
+      "mae": 11.053655273553893,
+      "underestimate_rate": 0.49412020905923343,
+      "mean_underestimate_hours": 5.371802716359967,
+      "conditional_underestimate_hours": 10.871449128922416,
+      "coverage": 0.9026567944250871,
+      "width": 43.0613227677926
+    },
+    "far": {
+      "n": 907,
+      "positive_underestimates": 903,
+      "mae": 15.663882678815549,
+      "underestimate_rate": 0.9955898566703418,
+      "mean_underestimate_hours": 15.65897796890557,
+      "conditional_underestimate_hours": 15.728342212400168,
+      "coverage": 0.7905181918412348,
+      "width": 43.0613227677926
+    },
+    "near": {
+      "n": 940,
+      "positive_underestimates": 8,
+      "mae": 16.466585156304955,
+      "underestimate_rate": 0.00851063829787234,
+      "mean_underestimate_hours": 0.010783515886034647,
+      "conditional_underestimate_hours": 1.2670631166090711,
+      "coverage": 0.7638297872340426,
+      "width": 43.0613227677926
+    },
+    "high_load": {
+      "n": 927,
+      "positive_underestimates": 636,
+      "mae": 11.450832147330559,
+      "underestimate_rate": 0.686084142394822,
+      "mean_underestimate_hours": 9.077530092700702,
+      "conditional_underestimate_hours": 13.230928295493001,
+      "coverage": 0.8651564185544768,
+      "width": 43.0613227677926
+    },
+    "rain": {
+      "n": 1079,
+      "positive_underestimates": 625,
+      "mae": 11.302723390762871,
+      "underestimate_rate": 0.5792400370713624,
+      "mean_underestimate_hours": 7.32095170276165,
+      "conditional_underestimate_hours": 12.638891019647714,
+      "coverage": 0.8980537534754403,
+      "width": 43.0613227677926
+    }
+  },
+  "selected": {
+    "all": {
+      "n": 4592,
+      "positive_underestimates": 2285,
+      "mae": 2.781446329759391,
+      "underestimate_rate": 0.49760452961672474,
+      "mean_underestimate_hours": 1.3889324116951276,
+      "conditional_underestimate_hours": 2.791237476807013,
+      "coverage": 0.9037456445993032,
+      "width": 11.38094313506059
+    },
+    "far": {
+      "n": 907,
+      "positive_underestimates": 438,
+      "mae": 2.8361564251455094,
+      "underestimate_rate": 0.4829106945975744,
+      "mean_underestimate_hours": 1.290496157099323,
+      "conditional_underestimate_hours": 2.672328800203393,
+      "coverage": 0.9084895259095921,
+      "width": 11.38094313506059
+    },
+    "near": {
+      "n": 940,
+      "positive_underestimates": 477,
+      "mae": 2.7936371344105675,
+      "underestimate_rate": 0.5074468085106383,
+      "mean_underestimate_hours": 1.4038678911074598,
+      "conditional_underestimate_hours": 2.7665321124549522,
+      "coverage": 0.8946808510638298,
+      "width": 11.38094313506059
+    },
+    "high_load": {
+      "n": 927,
+      "positive_underestimates": 464,
+      "mae": 2.946171919141648,
+      "underestimate_rate": 0.5005393743257821,
+      "mean_underestimate_hours": 1.3234295263889007,
+      "conditional_underestimate_hours": 2.6440068339709293,
+      "coverage": 0.8942826321467098,
+      "width": 11.380943135060589
+    },
+    "rain": {
+      "n": 1079,
+      "positive_underestimates": 558,
+      "mae": 2.778684006375809,
+      "underestimate_rate": 0.5171455050973123,
+      "mean_underestimate_hours": 1.3389671650220287,
+      "conditional_underestimate_hours": 2.589149768922525,
+      "coverage": 0.907321594068582,
+      "width": 11.380943135060592
+    }
+  },
+  "paired_ci": {
+    "delta": 8.272208943794501,
+    "lo": 8.048153920975974,
+    "hi": 8.500785964556151,
+    "n": 4592,
+    "repeats": 1999,
+    "unit": "order (independent user)"
+  },
+  "max_optimization_diff": 1.4210854715202004e-14
+}

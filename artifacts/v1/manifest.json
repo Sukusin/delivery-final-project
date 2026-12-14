@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "features": [
+    "distance_km",
+    "warehouse_load",
+    "rain"
+  ],
+  "runtime": "sklearn",
+  "file": "model.joblib",
+  "sha256": "08aff6c83d0ebc1f864fbd5542a58f840b24b17a1249cde4328cbedf3e25921a",
+  "radius": 5.690471567530295,
+  "fallback_hours": 42.63767155760944,
+  "fallback_radius": 21.650004178352297,
+  "timeout_ms": 20
+}

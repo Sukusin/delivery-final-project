@@ -1,0 +1,8 @@
+window,psi_distance,signal,action,state,actual_v2,stable_n,stable_errors,stable_error_rate,stable_p95_ms,stable_degraded_rate,canary_n,canary_errors,canary_error_rate,canary_p95_ms,canary_degraded_rate
+0,0.025252941904836557,none,shadow_pass,shadow,0.0,200,0,0.0,2.276712950151702,0.0,200,0,0.0,1.6010306995667603,0.0
+1,0.01269790612787896,none,healthy_hold,canary,0.285,143,0,0.0,1.7795526001464173,0.0,57,0,0.0,1.3899385996410272,0.0
+2,0.0833493204638599,data_quality,data_quality_hold,canary,0.195,161,0,0.0,0.9158800003206125,1.0,39,0,0.0,0.9944514995368081,1.0
+3,1.583331420422126,distance_drift,healthy_hold,canary,0.325,135,0,0.0,1.6613329001302186,0.0,65,0,0.0,1.0501032000320263,0.0
+4,1.522512485463136,distance_drift,hold_regression,canary,0.255,149,0,0.0,1.5080723997016319,0.0,51,51,1.0,1.0246724996250123,0.0
+5,1.4281156682314813,distance_drift,rollback,rolled_back,0.26,148,0,0.0,1.478422600439444,0.0,52,52,1.0,0.9821418498631828,0.0
+6,1.6190076878354671,distance_drift,recovery_confirmed,rolled_back,0.0,200,0,0.0,1.2948051000421397,0.0,0,0,,,

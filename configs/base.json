@@ -1,0 +1,12 @@
+{
+  "seed": 2026, "rows_per_period": 6000, "period_days": 30,
+  "start_utc": "2026-01-01T00:00:00Z", "rain_probability": 0.25,
+  "late_update_probability": 0.08, "noise_sd_hours": 3,
+  "maturity_hours": 169, "bootstrap_repeats": 1999,
+  "selection_tolerance_mae": 0.05, "interval_level": 0.9,
+  "slices": {"far": 800, "near": 200, "high_load": 0.8},
+  "service": {"timeout_ms": 20, "p95_ms": 100, "target_qps": 20, "max_inflight": 32},
+  "benchmark": {"warmup": 20, "requests": 100, "repeats": 3},
+  "rollout": {"share": 0.25, "window_size": 200, "min_per_version": 20, "consecutive": 2, "error_limit": 0.01, "p95_ms": 100, "missing_limit": 0.05, "psi_limit": 0.2},
+  "update": {"max_mae_regression": 0.1, "max_slice_mae_regression": 0.3, "min_coverage": 0.87, "max_interval_width_regression": 1.0}
+}

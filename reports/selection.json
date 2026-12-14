@@ -1,0 +1,11 @@
+{
+  "validation_mae": {
+    "median": 11.112649876089213,
+    "linear": 2.7929142580073094,
+    "hgb": 2.861024017908511
+  },
+  "selected": "linear",
+  "tolerance": 0.05,
+  "radius": 5.690471567530295,
+  "baseline_radius": 21.5306613838963
+}

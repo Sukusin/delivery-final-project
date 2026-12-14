@@ -1,0 +1,15 @@
+{
+  "version": "v2",
+  "features": [
+    "distance_km",
+    "warehouse_load",
+    "rain"
+  ],
+  "runtime": "fast",
+  "file": "model.json",
+  "sha256": "8b32075ff90b12c37b5a527dbb152c417cf9d661dc6b5ba329c2db19e098a095",
+  "radius": 5.690471567530295,
+  "fallback_hours": 42.63767155760944,
+  "fallback_radius": 21.650004178352297,
+  "timeout_ms": 20
+}
